@@ -9,10 +9,9 @@
 </p>
 
 
-- 🔭 Actualmente estudio **Desarrollo de Aplicaciones Web (DAW)** en **Digitech FP**, en Valencia
-- 🎯 Busco **prácticas (FCT) de desarrollo web entre marzo y junio de 2027** en el área de Valencia
-- 💬 Pregúntame sobre **Java (Spring Boot), JavaScript/TypeScript (Angular, React), Python, PHP, MySQL, PostgreSQL y Git**
-- 📫 Cómo contactar conmigo: **eloyhx@gmail.com**
+- 🔭 Currently studying **Web Application Development (DAW)** at **Digitech FP**, in Valencia
+- 💬 Ask me about **Java (Spring Boot), JavaScript/TypeScript (Angular, React), Python, PHP, MySQL, PostgreSQL and Git**
+- 📫 How to reach me: **eloyhx@gmail.com**
 
 
 <a href="https://github.com/EloyRomero19">

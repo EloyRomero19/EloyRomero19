@@ -36,11 +36,11 @@
 ### 🚀 Proyectos destacados
 
 
-| Proyecto | Descripción | Stack |
+| Project | Description | Stack |
 |---|---|---|
-| [**¿Qué falta?**](https://github.com/EloyRomero19/supermercado-app) · [demo](https://supermercado-app-seven.vercel.app) | Lista de la compra compartida en tiempo real, instalable como PWA | Spring Boot · React · PostgreSQL |
-| [**GymFit ERP**](https://github.com/EloyRomero19/GymFit-Management-System) | Sistema de gestión de gimnasios: clientes, reservas, pagos y asistencia | Python · CustomTkinter · MySQL |
-| [**SuperCarsWeb**](https://github.com/EloyRomero19/SuperCarsWeb) | Web responsive de superdeportivos con catálogo, noticias y contacto | Angular 19 · TypeScript · Bootstrap |
+| [**¿Qué falta?**](https://github.com/EloyRomero19/supermercado-app) · [demo](https://supermercado-app-seven.vercel.app) | Real-time shared shopping list, installable as a PWA | Spring Boot · React · PostgreSQL |
+| [**GymFit ERP**](https://github.com/EloyRomero19/GymFit-Management-System) | Gym management system: clients, bookings, payments and attendance | Python · CustomTkinter · MySQL |
+| [**SuperCarsWeb**](https://github.com/EloyRomero19/SuperCarsWeb) | Responsive supercar website with catalog, news and contact form | Angular 19 · TypeScript · Bootstrap |
 
 
 ---

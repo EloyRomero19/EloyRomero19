@@ -14,12 +14,7 @@
 - 📫 How to reach me: **eloyhx@gmail.com**
 
 
-<a href="https://github.com/EloyRomero19">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EloyRomero19&layout=compact&langs_count=6" alt="Most used languages" />
-</a>
-<a href="https://github.com/EloyRomero19">
-  <img src="https://github-readme-stats.vercel.app/api?username=EloyRomero19&show_icons=true" alt="GitHub stats" />
-</a>
+
 
 ### 🛠️ Tecnologías
 

@@ -20,5 +20,6 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: "main"
           UTC_OFFSET: 1
+          EXCLUDE: "HTML,CSS"
           THEME: "github_dark"
           AUTO_PUSH: true

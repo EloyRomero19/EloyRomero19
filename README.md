@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Eloy Romero Lázaro</h1>
 
 
-<h3 align="center">Desarrollador Web Full Stack · Java + Spring Boot · Angular · React</h3>
+<h3 align="center">Full Stack Web Developer · Java + Spring Boot · Angular · React</h3>
 
 
 <p align="center">
@@ -19,7 +19,7 @@
   <img src="https://raw.githubusercontent.com/EloyRomero19/EloyRomero19/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages in commits" width="48%" />
 </p>
 
-### 🛠️ Tecnologías
+### 🛠️ Tech stack
 
 
 <p>
@@ -27,10 +27,10 @@
 </p>
 
 
-*Bases de datos: MySQL · PostgreSQL · Oracle*
+*Databases: MySQL · PostgreSQL · Oracle*
 
 
-### 🚀 Proyectos destacados
+### 🚀 Featured projects
 
 
 | Project | Description | Stack |

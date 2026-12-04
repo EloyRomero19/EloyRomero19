@@ -14,10 +14,7 @@
 - 📫 How to reach me: **eloyhx@gmail.com**
 
 
-<p align="left">
-  <img src="https://raw.githubusercontent.com/EloyRomero19/EloyRomero19/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per language" width="48%" />
-  <img src="https://raw.githubusercontent.com/EloyRomero19/EloyRomero19/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most used languages in commits" width="48%" />
-</p>
+
 
 ### 🛠️ Tech stack
 
